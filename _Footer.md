@@ -1,3 +1,3 @@
-    python diffdomains.py dvsd one <chr> <start> <end> <hic0> <hic1> [options]  
+    comp2domains_by_twtest(chrn,start,end,fhic0,fhic1,reso,ofile)
 
 
