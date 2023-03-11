@@ -1,1 +1,0 @@
-    comp2domains_by_twtest_parallel(fhic0,fhic1,tadlist_of_hic0,ofile)
