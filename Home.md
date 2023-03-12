@@ -84,3 +84,5 @@ comp2domains_by_twtest_parallel(
   'GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt',
   ofile = '/lanec2_home/zhangx/R/DiffDomain/package-multiple-test-2')
 ```
+
+# Data
