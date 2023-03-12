@@ -1,6 +1,9 @@
 Welcome to the testdiff wiki! There is a summary of usage.
 
-## Usage
+# Install
+
+
+# Usage
 
 
 1. comapre single TAD
