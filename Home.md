@@ -74,14 +74,14 @@ comp2domains_by_twtest(1,163500000,165000000,
                        "https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic", 
 		       "https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic",
                        reso = 10000,
-                       ofile = 'package-single-test-2')
+                       ofile = "package-single-test-2")
 ```
 2. multiple comparison
 ```
 comp2domains_by_twtest_parallel(
   "https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic", 
   "https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic", 
-  'GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt',
-  ofile = 'package-multiple-test-2')
+  "GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt",
+  ofile = "package-multiple-test-2")
 ```
 
