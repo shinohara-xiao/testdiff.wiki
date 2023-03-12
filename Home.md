@@ -2,7 +2,8 @@
 Welcome to the testdiff wiki! There is a summary of usage.
 
 ## Main methods
-### Usage：
+### Usage
+
 
 1. comapre single TAD
 
@@ -12,7 +13,7 @@ Welcome to the testdiff wiki! There is a summary of usage.
 
 `comp2domains_by_twtest(fhic0,fhic1,tadlist_of_hic0.bed,[options])`
 
-### Options:
+### Options
 
 * reso: resolution for hicfile [default:100000]
 * min_nbin: effective number of bin [default:10]
@@ -24,7 +25,7 @@ In other words, DiffDomain compares the TAD contact matrixes with no less than m
 * hicnorm: hic matrix normalization method [default:KR]
 * chrn: chromosome number [default:ALL]
 
-### Examples:
+### Examples
 1. comapre single TAD
 ```
 comp2domains_by_twtest(1,163500000,165000000,
