@@ -85,4 +85,3 @@ comp2domains_by_twtest_parallel(
   ofile = '/lanec2_home/zhangx/R/DiffDomain/package-multiple-test-2')
 ```
 
-# Data
