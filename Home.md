@@ -1,6 +1,47 @@
 Welcome to the testdiff wiki! There is a summary of usage.
 
+This is the very first R version of diffdomain, and we will continue to improve it.
+
 # Install
+Step1:
+
+The package needs 'stringr', 'RMTstat' , and 'stawr' installed.
+
+* `install.packages('stringr')`
+
+* `install.packages('RMTstat')`
+
+* `install.packages('strawr')`
+
+Step2:
+
+install dfifdomain_0.1.0.tar.gz 
+
+For Linux
+
+```
+git clone https://github.com/Tian-Dechao/diffDomain/diffdomain-R
+cd diffdomain-R
+```
+
+For R studio
+* Tools - Install Packages - Install from choose 'Package Archive File(.tar.gz)
+
+* Package archive choose dfifdomain_0.1.0.tar.gz  and Install
+
+![image](https://user-images.githubusercontent.com/76273145/224524899-5b7272ff-1f1e-4c88-932a-57002c8fcaf7.png)
+
+Step3:
+
+```
+library(diffdomain)
+```
+
+
+
+
+
+
 
 
 # Usage
