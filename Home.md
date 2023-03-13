@@ -67,7 +67,7 @@ library(diffdomain)
 * reso: resolution for hicfile [default:100000]
 * min_nbin: effective number of bin [default:10]
 * f: filtering parameter for filtering the null values of the matrix[0~1) [default:0.5]
-> For example, when setting ‘--f 0.6’, in the contact matrix of a TAD, if the number of the columns, whose proportions of missing values is lower than 40%, is smaller than min_nbin, DiffDomain will skip comparing this TAD anymore and set its result (statistics, the 5th column ; P value, the 6th column) as NAN.
+> For example, when setting ‘--f 0.6’, in the contact matrix of a TAD, if the number of the columns, whose proportions of missing values is lower than 40%, is smaller than min_nbin, DiffDomain will skip comparing this TAD anymore and set its result (statistics, the 5th column ; P value, the 6th column) as NA.
 In other words, DiffDomain compares the TAD contact matrixes with no less than min_nbin columns, whose missing values are less than (1-f)*100%.
 
 * ofile: the filepath for output file [default:stdout]
