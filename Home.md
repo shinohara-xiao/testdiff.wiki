@@ -28,6 +28,8 @@ For R studio
 
 Method1:
 
+You need to install this package locally first.
+
 * Tools --> Install Packages --> Install from choose 'Package Archive File(.tar.gz)'
 
 * Package archive choose dfifdomain_0.1.0.tar.gz  --> Install
@@ -36,7 +38,7 @@ Method1:
 
 Method2:
 
-* `install.packages("diffdomain")`
+* `install.packages("Path/diffdomain_0.1.0.tar.gz",repos = NULL,type = "source")`
 
 Step3:
 
