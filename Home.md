@@ -25,11 +25,18 @@ cd diffdomain-R
 ```
 
 For R studio
+
+Method1:
+
 * Tools --> Install Packages --> Install from choose 'Package Archive File(.tar.gz)'
 
 * Package archive choose dfifdomain_0.1.0.tar.gz  --> Install
 
 ![image](https://user-images.githubusercontent.com/76273145/224524899-5b7272ff-1f1e-4c88-932a-57002c8fcaf7.png)
+
+Method2:
+
+install.packages("diffdomain")
 
 Step3:
 
