@@ -7,11 +7,11 @@ Step1:
 
 The package needs 'stringr', 'RMTstat' , and 'stawr' installed.
 
-* `install.packages('stringr')`
+* ` install.packages('stringr')`
 
-* `install.packages('RMTstat')`
+* ` install.packages('RMTstat')`
 
-* `install.packages('strawr')`
+* ` install.packages('strawr')`
 
 Step2:
 
@@ -36,13 +36,11 @@ Method1:
 
 Method2:
 
-install.packages("diffdomain")
+* `install.packages("diffdomain")`
 
 Step3:
 
-```
-library(diffdomain)
-```
+* `library(diffdomain)`
 
 
 
