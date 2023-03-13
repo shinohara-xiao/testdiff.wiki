@@ -3,7 +3,7 @@ Welcome to the testdiff wiki! There is a summary of usage.
 This is the very first R version of diffdomain, and we will continue to improve it !!!
 
 # Install
-Step1:
+ Step1:
 
 The package needs 'stringr', 'RMTstat' , and 'stawr' installed.
 
@@ -13,16 +13,22 @@ The package needs 'stringr', 'RMTstat' , and 'stawr' installed.
 
 * ` install.packages('strawr')`
 
-Step2:
+ Step2:  
 
 install dfifdomain_0.1.0.tar.gz 
 
 For Linux
 
+
 ```
-git clone https://github.com/Tian-Dechao/diffDomain/diffdomain-R
-cd diffdomain-R
+wget https://github.com/Tian-Dechao/diffDomain/blob/main/diffdomain-R/diffdomain_0.1.0.tar.gz
+cd diffDomain/diffdomain-R
+
+R
+install.packages('diffdomain_0.1.0.tar.gz', repos = NULL,type = 'source')
 ```
+
+![image](https://user-images.githubusercontent.com/76273145/224593872-9203e37c-1232-424d-8196-40d56394887b.png)
 
 For R studio
 
