@@ -45,7 +45,7 @@ data/GSE63525_K562_combined.hic \
 --svsfile svsfile  --fsvs K562_SVs.bed
 ```
 <center class="half">
-    <img src="https://github.com/shinohara-xiao/testdiff/assets/76273145/6098b03e-5fc2-4fb2-b171-09f818880487" width="500"/>     <img src="https://github.com/shinohara-xiao/testdiff/assets/76273145/15efacd1-0e84-400e-924d-fdf925809451" width="500"/>
+    <img src="https://github.com/shinohara-xiao/testdiff/assets/76273145/6098b03e-5fc2-4fb2-b171-09f818880487" width="400"/> <img src="https://github.com/shinohara-xiao/testdiff/assets/76273145/15efacd1-0e84-400e-924d-fdf925809451" width="400"/>
 </center>
 
 >  Picture on the left is the GM12878 Hi-C and picture on the right is the K562 Hi-C of region chr10:103580000-103875000
